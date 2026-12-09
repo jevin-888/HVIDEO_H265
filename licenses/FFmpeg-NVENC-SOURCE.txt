@@ -1,0 +1,20 @@
+FFmpeg NVENC compatibility runtime
+
+tools/ffmpeg-nvenc-compat.exe: FFmpeg 6.1.1 essentials static build by Gyan.
+Used for HEVC NVENC encoding when the primary FFmpeg requires a newer NVIDIA
+driver API than a GTX 10-series/Pascal GPU can provide.
+
+Binary release:
+https://github.com/GyanD/codexffmpeg/releases/tag/6.1.1
+Archive:
+https://github.com/GyanD/codexffmpeg/releases/download/6.1.1/ffmpeg-6.1.1-essentials_build.zip
+Archive SHA256 (locally computed from the release download):
+742e32fc9f92681f9f254b925e1b613fdd8074ba40749d4879aefdb009b94cc5
+Extracted ffmpeg.exe SHA256:
+04e1307997530f9cf2fe35cba2ca7e8875ca91da02f89d6c7243df819c94ad00
+
+FFmpeg upstream source (n6.1.1):
+https://github.com/FFmpeg/FFmpeg/tree/n6.1.1
+Build information and linked component sources:
+https://www.gyan.dev/ffmpeg/builds/
+The binary is built with --enable-gpl --enable-version3; see FFmpeg-GPL.txt.

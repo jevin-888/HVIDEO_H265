@@ -1,0 +1,23 @@
+# 构建与分发包
+/dist/
+/dist-1.7.0/
+/dist-1.7.1/
+/build-1.6.95/
+/build-1.6.96/
+/build-1.6.99/
+/build-1.7.1/
+/build_registration_110/
+# 运行时数据与模型
+/models/
+/work/
+/records/
+/diagnostics/
+/accompaniment-logs/
+/lyrics-runtime/
+# 第三方与缓存
+/tools/
+/__pycache__/
+*.pyc
+*.exe
+*.dll
+*.pyd

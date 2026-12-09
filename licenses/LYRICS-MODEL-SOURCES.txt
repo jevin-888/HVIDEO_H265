@@ -1,0 +1,24 @@
+Multilingual lyrics alignment, H265 1.6.15
+
+Qwen3-ASR-1.7B / Qwen3-ASR-0.6B
+https://huggingface.co/Qwen/Qwen3-ASR-1.7B
+https://huggingface.co/Qwen/Qwen3-ASR-0.6B
+License: Apache-2.0 (see model cards).
+
+Qwen3-ForcedAligner-0.6B
+https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B
+License: Apache-2.0.
+Used for Chinese and Cantonese character alignment. Official checkpoint
+supports 11 languages, but Latin word units are not fabricated into letters.
+
+facebook/mms-1b-all
+https://huggingface.co/facebook/mms-1b-all
+License: Creative Commons Attribution-NonCommercial 4.0 International.
+See MMS-CC-BY-NC-4.0.txt. Commercial use is not permitted by this license.
+MMS: Massively Multilingual Speech, Meta AI, 2023.
+Shared weights plus the 27 selected language adapters are redistributed
+unchanged, for noncommercial multilingual character alignment.
+Model card and supplemental model SHA-256 manifest accompany the weights.
+
+Existing Indonesian CTC weights and ASR runtime are retained from the prior
+complete release. The incremental archive does not replace them.

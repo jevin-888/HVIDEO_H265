@@ -1,0 +1,27 @@
+Real-ESRGAN general-x4v3 (SRVGGNetCompact, 32 body convolutions, RGB 4x)
+Upstream: https://github.com/xinntao/Real-ESRGAN
+Architecture revision: fa4c8a03ae3dbc9ea6ed471a6ab5da94ac15c2ea (v0.3.0)
+https://github.com/xinntao/Real-ESRGAN/blob/fa4c8a03ae3dbc9ea6ed471a6ab5da94ac15c2ea/realesrgan/archs/srvgg_arch.py
+Checkpoint: https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-general-x4v3.pth
+Checkpoint SHA256: 8DC7EDB9AC80CCDC30C3A5DCA6616509367F05FBC184AD95B731F05BECE96292
+Bundled ONNX: models/realesr_general_x4v3.onnx
+ONNX SHA256: 13B861B887A5B1BA8214ABA47CFF49830527E57D343AD718BCBB985937297A7D
+License: BSD-3-Clause; see Real-ESRGAN-BSD-3-Clause.txt.
+Converted locally using export_realesrgan_onnx.py (opset 17, float32, dynamic H/W).
+Interface: image [1,3,H,W] RGB float32 [0,1] -> restored [1,3,4H,4W].
+No online inference; registration remains the host application's existing service.
+
+
+RealESRGAN_x4plus:
+Upstream checkpoint: https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth
+Checkpoint SHA256: 4FA0D38905F75AC06EB49A7951B426670021BE3018265FD191D2125DF9D682F1
+ONNX: models/realesrgan_x4plus.onnx
+ONNX SHA256: BC9C13A87123D7124A4C7C2F41640CF899EC7D12FADF0173EB7C6FE3830024A7
+Architecture: RRDBNet, adapted from XPixelGroup/BasicSR v1.4.2; Apache-2.0 portions are in BasicSR-Apache-2.0.txt.
+
+RealESRNet_x4plus:
+Upstream checkpoint: https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.1/RealESRNet_x4plus.pth
+Checkpoint SHA256: A820B9BDE89A874D7599D545567308CE6C128FC8754A53208EDA016D40AA81DF
+ONNX: models/realesrnet_x4plus.onnx
+ONNX SHA256: 55140CFE6F4A09ABC5FDB8677501921950F7AABA1B5D7F0FA722BE8ABF94A366
+Architecture: RRDBNet without GAN residual emphasis, adapted from XPixelGroup/BasicSR v1.4.2; Apache-2.0 portions are in BasicSR-Apache-2.0.txt.

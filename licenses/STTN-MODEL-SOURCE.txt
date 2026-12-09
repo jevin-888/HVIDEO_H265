@@ -1,0 +1,28 @@
+STTN mask-driven checkpoint provenance
+
+Source repository:
+https://github.com/YaoFANGUK/video-subtitle-remover
+
+Pinned source commit:
+e109b9ddc1d0e8f153199dfa05c1d767546906d8
+
+Source file:
+backend/models/sttn-det/sttn.pth
+
+Source Git blob:
+4b9c2458591463af28c8f5b7044a09f8689f87c1
+
+Source checkpoint SHA-256:
+25B0C2C30042D82EFD1893BD42EC726764262D94115393A1718F8D65D2A7817B
+
+Converted ONNX SHA-256:
+90A3E8D7858E62F4DB7228CECFBA7446EBCE1FA74A516DE2FE40A8D8B1BA2166
+
+The source repository is distributed under the Apache License, Version 2.0.
+See APACHE-2.0.txt in this directory.
+
+Native CUDA FP32 weights (sttn_cuda_weights.npz):
+7E0FDF2B9CFDB74752A20F728EB9EA17115C0B3B1115022D7FEC02C98015038D
+These 112 tensors are extracted verbatim from the verified ONNX initializers.
+No retraining, quantisation, temporal subsampling or FP16 conversion is applied.
+Architecture shared by export and CUDA worker: sttn_network.py.
